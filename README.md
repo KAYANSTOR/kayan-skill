@@ -14,6 +14,7 @@
 - [`15-Testing-QA/ai-agentic-web-testing/`](./15-Testing-QA/ai-agentic-web-testing/SKILL.md): تنسيق اختبار المواقع بالوكلاء من منظور الزائر والعميل والمجرب ومحلل API والوصول والمظهر، ثم تحويل النتائج إلى Playwright وCI.
 - [`00-MASTER/`](./00-MASTER/): السياسات المركزية للأمان والتوافق وسير العمل والصلاحيات.
 - [`registry/`](./registry/): سجل المهارات ومصادرها ومصفوفة توافق الأدوات.
+- [`upstream-addons/`](./upstream-addons/): نسخ كاملة قابلة للمراجعة من إضافات الفيديو، مع فهرس المصادر في [`UPSTREAM_ADDONS.md`](./UPSTREAM_ADDONS.md).
 - [`scripts/`](./scripts/): أدوات التثبيت والتحقق وتدقيق المصادر والتحديث الآمن.
 - [`CHANGELOG.md`](./CHANGELOG.md): سجل تغييرات الكتالوج وإصداراته.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md): قواعد إضافة المهارات وتحديث المصادر.

@@ -16,6 +16,7 @@ kayan-skill/
 ├── 07-SEO-Marketing/          # SEO وGEO والمحتوى والتجارة
 ├── 08-Security-Auditing/     # التدقيق الأمني وSAST والثغرات
 ├── registry/                  # سجل المهارات والمصادر والتوافق
+├── upstream-addons/          # نسخ كاملة للمصادر الخارجية القابلة للمراجعة
 ├── scripts/                   # التثبيت والتحقق والتدقيق والتحديث الآمن
 ├── tests/                     # اختبارات الكتالوج نفسه
 └── .github/workflows/         # تحقق تلقائي عند Push وPull Request

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-30",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -352,6 +352,116 @@
       "commit_or_tag": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
       "license": "see copied plugin LICENSE and NOTICE.md",
       "notes": "Copied plugins/claude-security at version 0.13.1; review upstream changes before updating."
+    },
+    {
+      "repository": "https://github.com/mattpocock/skills",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "9d775f407fb793553675fbe2c12749c89263825d",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/skills-mattpocock",
+      "notes": "سير عمل هندسي وإنتاجي يتضمن TDD وcode review وdiagnosing bugs وto-spec وtriage وprototype. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/obra/superpowers",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/superpowers",
+      "notes": "مجموعة سير عمل للتفكير والعصف الذهني وكتابة الخطط والتنفيذ والاختبار والمراجعة والتطوير عبر الوكلاء. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/taste-skill",
+      "notes": "مهارة تصميم عالية الذوق للواجهات، مع أنماط بصرية وقواعد لمقاومة التصاميم النمطية وقوالب ومعاينات. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "bdb01eb4eec944f39ad3bac3350a7d6477d9d8da",
+      "license": "Apache-2.0",
+      "upstream_path": "upstream-addons/hyperframes",
+      "notes": "أدوات وإطارات لإنشاء motion graphics والفيديو، بما في ذلك captions وblocks وmedia وreverse-any-video. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/anthropics/skills",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "license": "NOASSERTION",
+      "upstream_path": "upstream-addons/skills",
+      "notes": "المهارات الرسمية من Anthropic للمستندات وPDF وPPTX وXLSX وfrontend design وskill creator وMCP builder وcanvas design. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "license": "Apache-2.0",
+      "upstream_path": "upstream-addons/claude-mem",
+      "notes": "ذاكرة ومراقبة وسير عمل لاسترجاع سياق جلسات Claude وتسجيل المعرفة والبحث فيها. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/blader/humanizer",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "a32f24407364c74c812b43c15926d638bee1e072",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/humanizer",
+      "notes": "مهارة لتحسين النصوص التي تبدو مولدة آليًا وجعلها أكثر طبيعية مع سكربت تحقق. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/mvanhorn/last30days-skill",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "2107c767942af0e3b15c387f6ef3509179c5e91d",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/last30days-skill",
+      "notes": "بحث في آخر 30 يومًا من Reddit وX وYouTube مع مهارة last30days ومواردها. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/AgriciDaniel/claude-seo",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/claude-seo",
+      "notes": "مجموعة مهارات SEO وGEO والتدقيق والمحتوى والروابط الخلفية وSchema وSitemap والتكاملات. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "categories": [
+        "upstream-addons"
+      ],
+      "status": "full-snapshot",
+      "commit_or_tag": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/Claude-Code-Game-Studios",
+      "notes": "استوديو ألعاب كامل داخل Claude Code بمهارات التخطيط والتصميم والبرمجة والاختبار، ومنها prototype. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
     }
   ]
 }
