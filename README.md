@@ -15,6 +15,7 @@
 - [`00-MASTER/`](./00-MASTER/): السياسات المركزية للأمان والتوافق وسير العمل والصلاحيات.
 - [`registry/`](./registry/): سجل المهارات ومصادرها ومصفوفة توافق الأدوات.
 - [`upstream-addons/`](./upstream-addons/): نسخ كاملة قابلة للمراجعة من إضافات الفيديو، مع فهرس المصادر في [`UPSTREAM_ADDONS.md`](./UPSTREAM_ADDONS.md).
+- [`SELECTED_ADDONS.md`](./SELECTED_ADDONS.md): الإضافات الجديدة التي اجتازت فلترة التكرار وأضيفت للمجموعات النشطة.
 - [`scripts/`](./scripts/): أدوات التثبيت والتحقق وتدقيق المصادر والتحديث الآمن.
 - [`CHANGELOG.md`](./CHANGELOG.md): سجل تغييرات الكتالوج وإصداراته.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md): قواعد إضافة المهارات وتحديث المصادر.

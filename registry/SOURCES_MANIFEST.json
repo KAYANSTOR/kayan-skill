@@ -462,6 +462,49 @@
       "license": "MIT",
       "upstream_path": "upstream-addons/Claude-Code-Game-Studios",
       "notes": "استوديو ألعاب كامل داخل Claude Code بمهارات التخطيط والتصميم والبرمجة والاختبار، ومنها prototype. النسخة الكاملة محفوظة للمراجعة؛ لا تُشغّل تلقائيًا."
+    },
+    {
+      "repository": "https://github.com/anthropics/skills",
+      "categories": [
+        "01-Core-Workflows",
+        "05-AI-Infrastructure",
+        "15-Testing-QA"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "license": "NOASSERTION",
+      "notes": "Selected non-duplicate file and API skills copied; existing frontend/PDF/PPTX skills retained."
+    },
+    {
+      "repository": "https://github.com/obra/superpowers",
+      "categories": [
+        "01-Core-Workflows"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "notes": "Selected execution, review, worktree, writing, and parallel-agent skills copied; duplicate workflow skills retained from catalog."
+    },
+    {
+      "repository": "https://github.com/mattpocock/skills",
+      "categories": [
+        "01-Core-Workflows",
+        "02-Architecture-Quality"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "9d775f407fb793553675fbe2c12749c89263825d",
+      "license": "MIT",
+      "notes": "Selected planning, triage, research, wizard, wayfinder, and Git-guardrail skills copied; duplicate engineering skills retained from catalog."
+    },
+    {
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "license": "MIT",
+      "notes": "Complete design-taste skill folder copied because assets, references, scripts, and gate are required together."
     }
   ]
 }
