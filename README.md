@@ -5,6 +5,7 @@
 - [`01-Core-Workflows/`](./01-Core-Workflows/): سير العمل الأساسي والمهام العامة التي يعتمد عليها الوكيل.
 - [`02-Architecture-Quality/`](./02-Architecture-Quality/): الهندسة المعمارية، جودة الكود، الاختبارات، والأمان والأداء، بما فيها [`ui-ux-behavior-qa-audit`](./02-Architecture-Quality/ui-ux-behavior-qa-audit/SKILL.md) للتدقيق البصري والسلوكي الشامل.
 - [`03-UI-UX-Design/`](./03-UI-UX-Design/): مهارات تصميم واجهات المستخدم وتجربة المستخدم، بما فيها [`brand-first-ui-refinement`](./03-UI-UX-Design/brand-first-ui-refinement/SKILL.md) لمراجعة الواجهة وفق العلامة والجمهور.
+- [`Kayan Flutter Toolkit`](./03-UI-UX-Design/kayan-flutter-toolkit/SKILL.md): مهارة توجيه إلى مستودع Flutter الخاص، لاختيار المهارات والمكونات المناسبة دون تكرار الأرشيف.
 - [`04-Web-Frameworks/`](./04-Web-Frameworks/): أطر وأدوات تطوير الويب مثل React وNext.js.
 - [`05-AI-Infrastructure/`](./05-AI-Infrastructure/): بوابات وموجهات الذكاء الاصطناعي مثل [`FreeLLMAPI`](./05-AI-Infrastructure/freellmapi/SKILL.md) وOmniRoute وAI Router.
 - [`06-Code-Analysis/`](./06-Code-Analysis/): أدوات تحليل قواعد الكود وبناء الرسوم البيانية المعرفية مثل Graphify.

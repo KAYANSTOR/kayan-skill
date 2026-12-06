@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-06",
   "catalog": "KAYANSTOR/kayan-skill",
-  "skill_count": 325,
+  "skill_count": 326,
   "skills": [
     {
       "id": "01-Core-Workflows/alibaba-open-code-review/open-code-review-delegate",
@@ -2264,6 +2264,32 @@
         "status": "catalog-validated",
         "checked_at": "2026-11-30",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/kayan-flutter-toolkit",
+      "name": "kayan-flutter-toolkit",
+      "description": "Use when developing Flutter UI, Arabic RTL, responsive layouts, animations, GPU effects, AI chat interfaces, or widget and visual quality tests with the private Kayan Flutter toolkit.",
+      "path": "03-UI-UX-Design/kayan-flutter-toolkit/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "when_to_use": null,
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "Multiple upstream UI/UX repositories and documented libraries; see registry/SOURCES_MANIFEST.json",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": null,
+        "copied_verbatim": false,
+        "last_reviewed": null
+      },
+      "verification": {
+        "status": "pending-ci",
+        "checked_at": null,
+        "notes": "Local router; toolkit access, compatibility and actual agent discovery must be verified."
       }
     },
     {
