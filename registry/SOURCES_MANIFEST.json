@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-06",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -505,6 +505,16 @@
       "commit_or_tag": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
       "license": "MIT",
       "notes": "Complete design-taste skill folder copied because assets, references, scripts, and gate are required together."
+    },
+    {
+      "repository": "https://github.com/KAYANSTOR/kayan-flutter-uiux",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "reference-only",
+      "commit_or_tag": "ca8e24200f1fc82e729363998107ed7ba4e68915",
+      "license": "Private toolkit; no content copied; upstream asset licenses remain with source.",
+      "notes": "Original local router only. Review and authorize new revisions."
     }
   ]
 }
