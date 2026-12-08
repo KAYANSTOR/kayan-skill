@@ -515,6 +515,105 @@
       "commit_or_tag": "ca8e24200f1fc82e729363998107ed7ba4e68915",
       "license": "Private toolkit; no content copied; upstream asset licenses remain with source.",
       "notes": "Original local router only. Review and authorize new revisions."
+    },
+    {
+      "repository": "https://github.com/adobe/leonardo",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "eb6481da40df27654ac8efa42038007f6fad2431",
+      "license": "Apache-2.0",
+      "upstream_path": "upstream-addons/design-tools/adobe-leonardo",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/primer/primitives",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "e484b61007d251589f298829ab5a817707023072",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/design-tools/primer-primitives",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/simple-icons/simple-icons",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "51aa779cf8c16e1a902f543be406688d22fa7db9",
+      "license": "CC0-1.0 repository; per-logo rights vary",
+      "upstream_path": "upstream-addons/design-tools/simple-icons-simple-icons",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/argyleink/open-props",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "f39ab7c377a0e047f930982e3611bbc95254a260",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/design-tools/argyleink-open-props",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/radix-ui/colors",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "dbdb85470547c7d34b9001f48fddb08ded335979",
+      "license": "MIT",
+      "upstream_path": "upstream-addons/design-tools/radix-ui-colors",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/gka/chroma.js",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "5f7e0bce31729f2134b5ffb734ac6a1d13f894e0",
+      "license": "BSD-3-Clause; embedded components vary",
+      "upstream_path": "upstream-addons/design-tools/gka-chroma.js",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/jxnblk/colorable",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "b07d211d3c40301a609e6ce6a1257043614f9b7c",
+      "license": "MIT declared; verify repository files",
+      "upstream_path": "upstream-addons/design-tools/jxnblk-colorable",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/Tanaguru/Contrast-Finder",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "927716729f7cb1768be67b382d2fe0401b279a3c",
+      "license": "AGPL-3.0",
+      "upstream_path": "upstream-addons/design-tools/Tanaguru-Contrast-Finder",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "https://github.com/Jack000/fontjoy",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "vendored-design-tool-snapshot-and-local-skill",
+      "commit_or_tag": "3f47f4c2890cd5ede20f728f01fb54d6ad7c97f2",
+      "license": "MIT repository; font licenses vary",
+      "upstream_path": "upstream-addons/design-tools/Jack000-fontjoy",
+      "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
     }
   ]
 }
