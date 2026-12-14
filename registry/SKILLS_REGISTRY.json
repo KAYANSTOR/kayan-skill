@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-14",
   "catalog": "KAYANSTOR/kayan-skill",
-  "skill_count": 335,
+  "skill_count": 336,
   "skills": [
     {
       "id": "01-Core-Workflows/alibaba-open-code-review/open-code-review-delegate",
@@ -1172,6 +1172,32 @@
         "status": "catalog-validated",
         "checked_at": "2026-12-08",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/admin-dashboard-screen-layout",
+      "name": "admin-dashboard-screen-layout",
+      "description": "Use when designing, building, or redesigning admin dashboards, back-office portals, management screens, and responsive data-heavy interfaces. Defines reusable screen composition, component placement, navigation, and progressive disclosure without prescribing visual identity or business labels.",
+      "path": "03-UI-UX-Design/admin-dashboard-screen-layout/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "when_to_use": null,
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "owner-authored specification; private reference reviewed",
+        "upstream_path": null,
+        "commit_or_tag": "7d7fdc86814ad9195a7f7e1d37c53934c9ec98aa",
+        "license": "LicenseRef-Kayan-Owner-Terms",
+        "copied_verbatim": false,
+        "last_reviewed": "2026-12-14"
+      },
+      "verification": {
+        "status": "metadata-checked",
+        "checked_at": "2026-12-14",
+        "notes": "Frontmatter and path checked; full catalog validation pending."
       }
     },
     {
