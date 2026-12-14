@@ -624,6 +624,39 @@
       "commit_or_tag": "7d7fdc86814ad9195a7f7e1d37c53934c9ec98aa",
       "license": "LicenseRef-Kayan-Owner-Terms",
       "notes": "Generalized component placement and screen composition only; no source code, business labels, data, or visual identity copied."
+    },
+    {
+      "repository": "https://github.com/greensock/gsap-skills",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "upstream_path": "skills",
+      "notes": "All eight official skills and llms.txt copied verbatim to 03-UI-UX-Design/gsap with upstream LICENSE. Runtime GSAP licensing is separate."
+    },
+    {
+      "repository": "https://github.com/microsoft/playwright-cli",
+      "categories": [
+        "15-Testing-QA"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "08f3db174ac08d6145de6de675a1837315724b27",
+      "license": "Apache-2.0",
+      "upstream_path": "skills/playwright-cli",
+      "notes": "Complete official skill directory, all ten references and LICENSE. CLI installation and browser actions require applicable project permission."
+    },
+    {
+      "repository": "https://github.com/anthropics/skills",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "upstream_path": "skills/frontend-design",
+      "notes": "Existing active SKILL.md and LICENSE.txt confirmed byte-identical to this revision; no duplicate added."
     }
   ]
 }
