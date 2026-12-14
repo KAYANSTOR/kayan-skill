@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-14",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -614,6 +614,16 @@
       "license": "MIT repository; font licenses vary",
       "upstream_path": "upstream-addons/design-tools/Jack000-fontjoy",
       "notes": "Shallow snapshot added at user request; local wrapper skill documents safe use and does not execute upstream scripts automatically."
+    },
+    {
+      "repository": "owner-authored layout specification (private reference reviewed)",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "original-local-skill",
+      "commit_or_tag": "7d7fdc86814ad9195a7f7e1d37c53934c9ec98aa",
+      "license": "LicenseRef-Kayan-Owner-Terms",
+      "notes": "Generalized component placement and screen composition only; no source code, business labels, data, or visual identity copied."
     }
   ]
 }
