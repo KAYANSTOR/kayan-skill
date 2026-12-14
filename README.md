@@ -8,6 +8,10 @@
 - [`تقسيم الشاشات لمشاريع لوحة الإدارات`](./03-UI-UX-Design/admin-dashboard-screen-layout/SKILL.md): قواعد عامة لتوزيع مكونات الشاشات الإدارية والتنقل والقوائم والتفاصيل والإعدادات على الجوال وسطح المكتب دون فرض هوية بصرية.
 - [`Kayan Flutter Toolkit`](./03-UI-UX-Design/kayan-flutter-toolkit/SKILL.md): مهارة توجيه إلى مستودع Flutter الخاص، لاختيار المهارات والمكونات المناسبة دون تكرار الأرشيف.
 - [`design-tools/`](./03-UI-UX-Design/design-tools/): مهارات الألوان، التوكنات، أصول الشعارات، تدقيق التباين، واستكشاف أزواج الخطوط، مع لقطات المصادر في [`upstream-addons/design-tools/`](./upstream-addons/design-tools/).
+- [`Image to Code`](./03-UI-UX-Design/image-to-code/SKILL.md): مهارة كيان الأصلية لتحويل الصور إلى واجهات قابلة للدمج والمقارنة البصرية الدقيقة، دون تغيير منطق الأعمال.
+- [`Frontend Design`](./03-UI-UX-Design/frontend-design/SKILL.md): مهارة Anthropic الرسمية المحفوظة محليًا، لتصميم واجهات متمايزة ومتقنة.
+- [`Playwright CLI`](./15-Testing-QA/playwright-cli/SKILL.md): مهارة Microsoft الرسمية الكاملة مع المراجع المحلية لاختبارات المتصفح والتفاعل والمقارنة البصرية.
+- [`GSAP — الحركات المتقدمة`](./03-UI-UX-Design/gsap/README.md): ثماني مهارات GreenSock الرسمية، مع ملفاتها وتراخيصها المحلية.
 - [`04-Web-Frameworks/`](./04-Web-Frameworks/): أطر وأدوات تطوير الويب مثل React وNext.js.
 - [`05-AI-Infrastructure/`](./05-AI-Infrastructure/): بوابات وموجهات الذكاء الاصطناعي مثل [`FreeLLMAPI`](./05-AI-Infrastructure/freellmapi/SKILL.md) وOmniRoute وAI Router.
 - [`06-Code-Analysis/`](./06-Code-Analysis/): أدوات تحليل قواعد الكود وبناء الرسوم البيانية المعرفية مثل Graphify.

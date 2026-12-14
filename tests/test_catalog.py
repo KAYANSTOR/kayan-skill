@@ -19,6 +19,15 @@ class CatalogTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_validator_ignores_example_snapshot_links_in_fenced_code(self) -> None:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        try:
+            from validate_catalog import markdown_links
+            sample = "[actual](reference.md)\n````bash\n[example](.playwright-cli/page.yml)\n```\n````\n~~~text\n[other](generated.yml)\n~~~\n[after](after.md)"
+            self.assertEqual(markdown_links(sample), ["reference.md", "after.md"])
+        finally:
+            sys.path.pop(0)
+
     def test_registry_matches_skill_count(self) -> None:
         registry = json.loads((ROOT / "registry" / "SKILLS_REGISTRY.json").read_text(encoding="utf-8"))
         actual = list(ROOT.glob("[0-9][0-9]-*/**/SKILL.md"))

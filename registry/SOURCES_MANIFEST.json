@@ -624,6 +624,64 @@
       "commit_or_tag": "7d7fdc86814ad9195a7f7e1d37c53934c9ec98aa",
       "license": "LicenseRef-Kayan-Owner-Terms",
       "notes": "Generalized component placement and screen composition only; no source code, business labels, data, or visual identity copied."
+    },
+    {
+      "repository": "https://github.com/anthropics/skills",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "existing-copy-verified",
+      "commit_or_tag": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "upstream_path": "skills/frontend-design",
+      "local_path": "03-UI-UX-Design/frontend-design",
+      "notes": "Existing SKILL.md matches upstream blob a5333457c414d20d625f307df945842c0952ecc3; LICENSE.txt retained. No duplicate or overwrite."
+    },
+    {
+      "repository": "https://github.com/microsoft/playwright-cli",
+      "categories": [
+        "15-Testing-QA"
+      ],
+      "status": "copied-complete-skill",
+      "commit_or_tag": "08f3db174ac08d6145de6de675a1837315724b27",
+      "license": "Apache-2.0",
+      "upstream_path": "skills/playwright-cli",
+      "local_path": "15-Testing-QA/playwright-cli",
+      "notes": "Official SKILL.md, all ten references and root LICENSE copied verbatim. Existing playwright-testing skill retained."
+    },
+    {
+      "repository": "https://github.com/greensock/gsap-skills",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "copied-complete-skills",
+      "commit_or_tag": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "upstream_path": "skills",
+      "local_path": "03-UI-UX-Design/gsap",
+      "notes": "All eight official skill folders, llms.txt and LICENSE copied verbatim. Skill license is not a substitute for checking library terms."
+    },
+    {
+      "repository": "https://github.com/openai/plugins",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "not-copied-proprietary",
+      "commit_or_tag": "89a096c0a8e28ea159dac28ce1d2313b2045a5fa",
+      "license": "Proprietary (product-design plugin manifest)",
+      "upstream_path": "plugins/product-design/skills/image-to-code",
+      "notes": "No upstream skill content or dependencies copied; local independently authored alternative is separately recorded."
+    },
+    {
+      "repository": "KAYANSTOR/kayan-skill",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "original-local-skill",
+      "commit_or_tag": null,
+      "license": "LicenseRef-Kayan-Owner-Terms",
+      "local_path": "03-UI-UX-Design/image-to-code",
+      "notes": "Independent, reusable screenshot-to-interface workflow with measured fidelity, visual QA and preservation of application behavior."
     }
   ]
 }
