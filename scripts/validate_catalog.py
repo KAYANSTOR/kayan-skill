@@ -12,6 +12,26 @@ CATEGORY_RE = re.compile(r"^\d{2}-")
 LINK_RE = re.compile(r"\[[^]]*\]\(([^)]+)\)")
 
 
+def markdown_prose(text: str) -> str:
+    """Exclude fenced code examples from Markdown link validation."""
+    lines: list[str] = []
+    fence: str | None = None
+    for line in text.splitlines():
+        stripped = line.lstrip(" ")
+        if len(line) - len(stripped) <= 3:
+            if fence is not None:
+                if re.fullmatch(re.escape(fence[0]) + r"{"+str(len(fence))+r",}[ \t]*", stripped):
+                    fence = None
+                continue
+            match = re.match(r"(`{3,}|~{3,})(.*)$", stripped)
+            if match and not (match[1][0] == "`" and "`" in match[2]):
+                fence = match[1]
+                continue
+        if fence is None:
+            lines.append(line)
+    return "\n".join(lines)
+
+
 def parse_frontmatter(path: Path) -> tuple[dict[str, str], list[str]]:
     text = path.read_text(encoding="utf-8")
     lines = text.splitlines()
@@ -86,7 +106,7 @@ def validate(root: Path) -> tuple[list[str], list[str], list[dict[str, object]]]
         line_count = len(path.read_text(encoding="utf-8").splitlines())
         if line_count > 500:
             warnings.append(f"{rel}: {line_count} lines; consider moving detail to references/")
-        for target in LINK_RE.findall(path.read_text(encoding="utf-8")):
+        for target in LINK_RE.findall(markdown_prose(path.read_text(encoding="utf-8"))):
             target = target.split("#", 1)[0].strip().strip("<>")
             if not target or target.startswith(("http://", "https://", "mailto:", "#")) or "{" in target or target in {"url"}:
                 continue
