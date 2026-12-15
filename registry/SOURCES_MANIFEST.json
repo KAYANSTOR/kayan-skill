@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -682,6 +682,16 @@
       "license": "LicenseRef-Kayan-Owner-Terms",
       "local_path": "03-UI-UX-Design/image-to-code",
       "notes": "Independent, reusable screenshot-to-interface workflow with measured fidelity, visual QA and preservation of application behavior."
+    },
+    {
+      "repository": "https://github.com/luigiluft/ditto",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "774c8d4fc9d4f81b533c97575389df4531facba9",
+      "license": "MIT",
+      "notes": "Complete upstream tree imported under 03-UI-UX-Design/ditto; original SKILL.md preserved as UPSTREAM-SKILL.md; active skill adds local safety and coverage contract; LICENSE and NOTICE retained."
     }
   ]
 }

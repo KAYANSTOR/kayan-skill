@@ -33,3 +33,5 @@ The machine-readable provenance record is maintained in [`registry/SOURCES_MANIF
 - User-provided specification: `03-UI-UX-Design/ui/mobile-first-card-ui-architecture`
 
 `request-refactor-plan` was intentionally omitted because it is no longer present in `mattpocock/skills`.
+
+- `luigiluft/ditto` — MIT; full source import and Kayan usage contract at `03-UI-UX-Design/ditto`.

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "catalog": "KAYANSTOR/kayan-skill",
-  "skill_count": 346,
+  "skill_count": 347,
   "skills": [
     {
       "id": "01-Core-Workflows/alibaba-open-code-review/open-code-review-delegate",
@@ -1536,6 +1536,37 @@
         "status": "catalog-validated",
         "checked_at": "2026-12-08",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/ditto",
+      "name": "ditto",
+      "description": "Clone/replicate ANY website (design, theme, animation, layout, WebGL) and rebuild it as your own — over a vendored recon+mirror+DNA+verify engine, parallel builder dispatch, an own-3D-asset route, and a rebrand mode wired to your brand tokens. Use when the user wants to clone, replicate, rebuild, or reverse-engineer a site: \"make a site like this one\", \"clone this front\", \"copy this animation 1:1\", \"use this site as the base for project X\", or \"pixel-perfect clone\". Takes 1+ URLs. Do NOT use to build a site from scratch with no reference (that's a design skill) nor to rip proprietary 3D assets.",
+      "path": "03-UI-UX-Design/ditto/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "when_to_use": "Authorized website teardown, multi-route UI and motion analysis, evidence-driven frontend reconstruction or rebranding.",
+      "required_tools": [
+        "Node.js",
+        "Playwright",
+        "Chromium"
+      ],
+      "supported_platforms": [
+        "generic-agent",
+        "claude-code"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "https://github.com/luigiluft/ditto",
+        "upstream_path": "SKILL.md",
+        "commit_or_tag": "774c8d4fc9d4f81b533c97575389df4531facba9",
+        "license": "MIT",
+        "copied_verbatim": false,
+        "last_reviewed": "2026-12-15"
+      },
+      "verification": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-15",
+        "notes": "Upstream source imported; local usage guard added; browser execution and catalog CI not yet verified."
       }
     },
     {
