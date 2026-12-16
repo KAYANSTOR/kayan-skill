@@ -211,6 +211,12 @@ npx bundlesize --config bundlesize.config.json
 npx --package=@lhci/cli lhci autorun
 ```
 
+## Capacity before architectural change
+
+When the report is about growth or saturation rather than one slow screen, measure time-to-usable on key pages, image bytes/decode, API p95/p99 and errors, and the most expensive database query fingerprints by total time and frequency. Record throughput, queue/pool waits, and resource saturation at the same load. Use a controlled environment and document dataset, device/network, duration, traffic mix, and cache state for comparable before/after runs. Avoid high-volume load on production without explicit authorization.
+
+Fix the largest measured bottleneck first and rerun against the same workload. Split services or add capacity only if the evidence shows remaining saturation against the agreed target; state the cost, a rollback threshold, and how you will verify gain under load. Treat [the GAOBA 31-point guide](https://gaoba.vercel.app/ar/resources/app-speed-31) as a reference, not a mandatory implementation list.
+
 ## See Also
 
 For detailed performance checklists, optimization commands, and anti-pattern reference, see `../../references/performance-checklist.md`.

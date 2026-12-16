@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "catalog": "KAYANSTOR/kayan-skill",
-  "skill_count": 347,
+  "skill_count": 349,
   "skills": [
     {
       "id": "01-Core-Workflows/alibaba-open-code-review/open-code-review-delegate",
@@ -443,6 +443,32 @@
       "verification": {
         "status": "catalog-validated",
         "checked_at": "2026-12-08",
+        "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
+      "id": "01-Core-Workflows/salem-eight-step-delivery",
+      "name": "salem-eight-step-delivery",
+      "description": "حوّل ميزة أو إصلاحًا متعدد المراحل إلى تسليم موثق: قرار معماري، نطاق، موافقات، أدلة اختبار، ومراقبة بعد النشر. لا تستخدمه لسؤال سريع أو تعديل نصي بسيط.",
+      "path": "01-Core-Workflows/salem-eight-step-delivery/SKILL.md",
+      "category": "01-Core-Workflows",
+      "when_to_use": null,
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "Kayan Soft (original)",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": null,
+        "copied_verbatim": true,
+        "last_reviewed": null
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-16",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1118,7 +1144,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-08",
+        "checked_at": "2026-12-16",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4456,6 +4482,32 @@
       }
     },
     {
+      "id": "07-SEO-Marketing/brand-reel-pilot",
+      "name": "brand-reel-pilot",
+      "description": "خطط لريل منتج قصير بهوية العلامة من لقطات حقيقية أو أصول مرخصة، وجهّز سيناريو ولوحة مشاهد وتسليمًا للمراجعة دون نشر تلقائي.",
+      "path": "07-SEO-Marketing/brand-reel-pilot/SKILL.md",
+      "category": "07-SEO-Marketing",
+      "when_to_use": null,
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "Kayan Soft (original)",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": null,
+        "copied_verbatim": true,
+        "last_reviewed": null
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-16",
+        "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
       "id": "07-SEO-Marketing/claude-seo/skills/seo-agentic",
       "name": "seo-agentic",
       "description": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools. Use when the user asks whether AI agents can use or browse the site, or about llms.txt or WebMCP. Exclude AI citability and brand signals (seo-geo) and commerce protocol depth (seo-ecommerce).",
@@ -5257,7 +5309,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-08",
+        "checked_at": "2026-12-16",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7994,7 +8046,7 @@
     {
       "id": "15-Testing-QA/playwright-testing",
       "name": "playwright-testing",
-      "description": "Use when test browser user journeys.",
+      "description": "اختبر رحلات المستخدم الحقيقية بالمتصفح، من التفاعل على الجوال وسطح المكتب إلى إثبات الحفظ وجمع أدلة القبول.",
       "path": "15-Testing-QA/playwright-testing/SKILL.md",
       "category": "15-Testing-QA",
       "when_to_use": null,
@@ -8013,7 +8065,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-08",
+        "checked_at": "2026-12-16",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },

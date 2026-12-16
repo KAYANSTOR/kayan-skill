@@ -36,6 +36,12 @@ def main() -> int:
         rel = path.relative_to(ROOT)
         category = rel.parts[0]
         source_repository = SOURCE_HINTS.get(category)
+        if rel.as_posix() in {
+            "01-Core-Workflows/salem-eight-step-delivery/SKILL.md",
+            "07-SEO-Marketing/brand-reel-pilot/SKILL.md",
+            "15-Testing-QA/playwright-testing/SKILL.md",
+        }:
+            source_repository = "Kayan Soft (original)"
         if rel.as_posix() == "08-Security-Auditing/security-audit-27/SKILL.md":
             source_repository = "user-provided specification"
         records.append({

@@ -1,6 +1,6 @@
 ---
 name: playwright-testing
-description: "Use when test browser user journeys."
+description: "اختبر رحلات المستخدم الحقيقية بالمتصفح، من التفاعل على الجوال وسطح المكتب إلى إثبات الحفظ وجمع أدلة القبول."
 license: LicenseRef-Kayan-Owner-Terms
 ---
 # playwright-testing
@@ -11,8 +11,8 @@ Test browser user journeys. Apply only when relevant to the requested task; insp
 ## Implementation workflow
 1. Identify the affected boundaries, existing conventions, dependencies and failure modes.
 2. Use role based locators isolated data and deterministic waits.
-3. Implement the smallest complete production change, preserving compatibility or documenting a migration.
-4. Run Chromium and relevant mobile viewport tests.
+3. Run the real journey in the authorized environment; do not change application code unless requested.
+4. Run Chromium and relevant mobile viewport tests. See [real-journey acceptance](references/real-journey-acceptance.md) for evidence, mobile coverage, and the KayanStor registration example.
 
 ## Acceptance criteria
 - The implementation satisfies the stated scope and the verification step above with recorded evidence.

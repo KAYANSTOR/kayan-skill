@@ -10,6 +10,11 @@
 - [`design-tools/`](./03-UI-UX-Design/design-tools/): مهارات الألوان، التوكنات، أصول الشعارات، تدقيق التباين، واستكشاف أزواج الخطوط، مع لقطات المصادر في [`upstream-addons/design-tools/`](./upstream-addons/design-tools/).
 - [`Image to Code`](./03-UI-UX-Design/image-to-code/SKILL.md): مهارة كيان الأصلية لتحويل الصور إلى واجهات قابلة للدمج والمقارنة البصرية الدقيقة، دون تغيير منطق الأعمال.
 - [`Frontend Design`](./03-UI-UX-Design/frontend-design/SKILL.md): مهارة Anthropic الرسمية المحفوظة محليًا، لتصميم واجهات متمايزة ومتقنة.
+- [منهج سالم للتسليم](./01-Core-Workflows/salem-eight-step-delivery/SKILL.md): ثماني خطوات من المعمارية إلى التحقق بعد النشر، مع مرجع اختياري لتكليف Paperclip واحد.
+- [اختبار رحلات المستخدم بـPlaywright](./15-Testing-QA/playwright-testing/SKILL.md): قبول المسارات الفعلية على الجوال والكمبيوتر مع أدلة وحالات PASS / FAIL / BLOCKED.
+- [قياس الأداء قبل التوسّع](./02-Architecture-Quality/performance-optimization/SKILL.md): قارن خط أساس لصفحات وصور وAPI وقاعدة البيانات قبل تغيير البنية.
+- [تدقيق أمان قاعدة البيانات](./08-Security-Auditing/security-audit-27/SKILL.md#3-قاعدة-البيانات-والمدخلات-من-المستخدم): مراجعة دفاعية لمعاملات SQL وفصل أدوار التشغيل والترحيلات.
+- [ريل تجريبي بهوية العلامة](./07-SEO-Marketing/brand-reel-pilot/SKILL.md): بطاقة هوية وسيناريو ولقطات من المنتج ومراجعة يدوية دون نشر تلقائي.
 - [`Playwright CLI`](./15-Testing-QA/playwright-cli/SKILL.md): مهارة Microsoft الرسمية الكاملة مع المراجع المحلية لاختبارات المتصفح والتفاعل والمقارنة البصرية.
 - [`GSAP — الحركات المتقدمة`](./03-UI-UX-Design/gsap/README.md): ثماني مهارات GreenSock الرسمية، مع ملفاتها وتراخيصها المحلية.
 - [`04-Web-Frameworks/`](./04-Web-Frameworks/): أطر وأدوات تطوير الويب مثل React وNext.js.
