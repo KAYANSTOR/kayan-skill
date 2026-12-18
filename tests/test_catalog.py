@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,10 +34,19 @@ class CatalogTests(unittest.TestCase):
     def test_registry_matches_skill_count(self) -> None:
         registry = json.loads((ROOT / "registry" / "SKILLS_REGISTRY.json").read_text(encoding="utf-8"))
         actual = list(ROOT.rglob("SKILL.md"))
-        self.assertEqual(registry["skill_count"], len(actual))
-        self.assertEqual(len(registry["skills"]), len(actual))
-        self.assertEqual(sum(item["scope"] == "active-catalog" for item in registry["skills"]), 349)
-        self.assertEqual(sum(item["scope"] == "upstream-archive" for item in registry["skills"]), 272)
+        self.assertEqual(registry["all_skill_count"], len(actual))
+        self.assertEqual(registry["skill_count"], 521)
+        self.assertEqual(len(registry["skills"]), 521)
+        self.assertEqual(registry["duplicate_count"], 100)
+
+    def test_registry_has_one_canonical_entry_per_normalized_name(self) -> None:
+        registry = json.loads((ROOT / "registry" / "SKILLS_REGISTRY.json").read_text(encoding="utf-8"))
+        normalized = [
+            " ".join(re.findall(r"[a-z0-9\u0600-\u06ff]+", item["name"].lower()))
+            for item in registry["skills"]
+        ]
+        self.assertEqual(len(normalized), len(set(normalized)))
+        self.assertEqual(len(registry["duplicates"]), 88)
 
     def test_all_governance_files_exist(self) -> None:
         for name in ("SECURITY_POLICY.md", "AGENT_COMPATIBILITY.md", "WORKFLOW_POLICY.md"):

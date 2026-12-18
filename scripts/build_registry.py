@@ -53,6 +53,10 @@ def tokens(*values: str) -> list[str]:
     return sorted({token for token in found if len(token) > 1})
 
 
+def normalized_name(value: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9\u0600-\u06ff]+", value.lower(), flags=re.UNICODE))
+
+
 def indexed_skill_files() -> list[Path]:
     """Return active skills and upstream skills for indexing, never for bulk loading."""
     return sorted(path for path in ROOT.rglob("SKILL.md") if ".git" not in path.parts)
@@ -63,6 +67,7 @@ def main() -> int:
     generated = date.today().isoformat()
     for path in indexed_skill_files():
         metadata, errors = parse_frontmatter(path)
+        metadata_valid = not errors
         rel = path.relative_to(ROOT)
         category = rel.parts[0]
         scope = "upstream-archive" if category == "upstream-addons" else "active-catalog"
@@ -117,19 +122,47 @@ def main() -> int:
                 "checked_at": generated,
                 "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review.",
             },
+            "_selection_score": (scope == "active-catalog", metadata_valid, len(content.splitlines()), rel.as_posix()),
         })
-    records.sort(key=lambda item: item["path"])
+    groups: dict[str, list[dict]] = {}
+    for record in records:
+        groups.setdefault(normalized_name(record["name"]), []).append(record)
+    canonical_records: list[dict] = []
+    duplicates: list[dict] = []
+    for name_key, group in sorted(groups.items()):
+        canonical = max(group, key=lambda item: item["_selection_score"])
+        canonical.pop("_selection_score", None)
+        canonical_records.append(canonical)
+        omitted = []
+        for duplicate in group:
+            if duplicate is canonical:
+                continue
+            omitted.append({"id": duplicate["id"], "path": duplicate["path"]})
+        if omitted:
+            duplicates.append({
+                "name": canonical["name"],
+                "normalized_name": name_key,
+                "canonical_id": canonical["id"],
+                "canonical_path": canonical["path"],
+                "omitted": omitted,
+                "selection_rule": "active-catalog > valid-frontmatter > longest-content > stable-path",
+            })
+    canonical_records.sort(key=lambda item: item["path"])
     payload = {
-        "schema_version": "2.0",
+        "schema_version": "2.1",
         "generated_at": generated,
         "catalog": "KAYANSTOR/kayan-skill",
-        "skill_count": len(records),
+        "all_skill_count": len(records),
+        "skill_count": len(canonical_records),
+        "duplicate_count": len(records) - len(canonical_records),
         "agent_read_policy": "READ_INDEX_FIRST__LOAD_ONE_EXACT_SKILL_ONLY",
-        "skills": records,
+        "deduplication_policy": "ONE_CANONICAL_SKILL_PER_NORMALIZED_NAME",
+        "duplicates": duplicates,
+        "skills": canonical_records,
     }
     output = ROOT / "registry" / "SKILLS_REGISTRY.json"
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote {len(records)} indexed skills to {output}")
+    print(f"Wrote {len(canonical_records)} unique indexed skills from {len(records)} files to {output}")
     return 0
 
 
