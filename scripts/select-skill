@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Select the smallest relevant skill using only registry/SKILLS_REGISTRY.json.
+
+This command intentionally never opens a SKILL.md file.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REGISTRY = ROOT / "registry" / "SKILLS_REGISTRY.json"
+
+
+def normalize(text: str) -> set[str]:
+    return {
+        token
+        for token in re.findall(r"[\w\u0600-\u06ff]+", text.lower(), flags=re.UNICODE)
+        if len(token) > 1
+    }
+
+
+def load_registry() -> dict:
+    return json.loads(REGISTRY.read_text(encoding="utf-8"))
+
+
+def rank(task: str, skills: list[dict]) -> list[tuple[int, dict]]:
+    query = normalize(task)
+    ranked: list[tuple[int, dict]] = []
+    for skill in skills:
+        terms = set(skill.get("keywords", []))
+        terms.update(normalize(f"{skill.get('name', '')} {skill.get('description', '')}"))
+        overlap = query & terms
+        score = len(overlap) * 10
+        if normalize(skill.get("name", "")) & query:
+            score += 8
+        if normalize(skill.get("category", "")) & query:
+            score += 3
+        if score:
+            ranked.append((score, skill))
+    return sorted(ranked, key=lambda item: (-item[0], item[1]["path"]))
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--task", help="Task description; reads the index only")
+    group.add_argument("--id", help="Print the exact indexed skill record")
+    parser.add_argument("--limit", type=int, default=5)
+    parser.add_argument("--include-upstream", action="store_true", help="Include indexed upstream archive entries explicitly")
+    parser.add_argument("--json", action="store_true", dest="as_json")
+    args = parser.parse_args()
+    payload = load_registry()
+    skills = payload.get("skills", [])
+    if not args.include_upstream:
+        skills = [skill for skill in skills if skill.get("discoverable_by_default", True)]
+
+    if args.id:
+        matches = [skill for skill in skills if skill["id"] == args.id or skill["path"] == args.id]
+        if not matches:
+            print(f"Skill not found in index: {args.id}", file=sys.stderr)
+            return 2
+        result = matches[0]
+        print(json.dumps(result, ensure_ascii=False, indent=2) if args.as_json else result["path"])
+        return 0
+
+    matches = rank(args.task, skills)[: max(args.limit, 1)]
+    if not matches:
+        print("No indexed skill matched. Do not scan SKILL.md files; refine the task or update the index.", file=sys.stderr)
+        return 2
+    if args.as_json:
+        print(json.dumps([{"score": score, **skill} for score, skill in matches], ensure_ascii=False, indent=2))
+    else:
+        print("INDEX-ONLY SELECTION (no SKILL.md content was read)")
+        for score, skill in matches:
+            print(f"{score:>3}  {skill['id']}  ::  {skill['summary']}")
+            print(f"     {skill['path']}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

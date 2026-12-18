@@ -8,3 +8,5 @@ ocr-*.json
 .env.*
 !.env.example
 .DS_Store
+# Local skill cache must never be committed; it can contain full skill content.
+.kayan-skill-cache/
