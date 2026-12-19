@@ -24,6 +24,9 @@ scripts/load-skill 03-UI-UX-Design/frontend-design
 - [`design-tools/`](./03-UI-UX-Design/design-tools/): مهارات الألوان، التوكنات، أصول الشعارات، تدقيق التباين، واستكشاف أزواج الخطوط، مع لقطات المصادر في [`upstream-addons/design-tools/`](./upstream-addons/design-tools/).
 - [`Image to Code`](./03-UI-UX-Design/image-to-code/SKILL.md): مهارة كيان الأصلية لتحويل الصور إلى واجهات قابلة للدمج والمقارنة البصرية الدقيقة، دون تغيير منطق الأعمال.
 - [`Frontend Design`](./03-UI-UX-Design/frontend-design/SKILL.md): مهارة Anthropic الرسمية المحفوظة محليًا، لتصميم واجهات متمايزة ومتقنة.
+- [`Kayan RVIOS Design System`](./03-UI-UX-Design/kayan-rvios-design-system/SKILL.md): تصميم واجهات عربية RTL وبناء صفحات الخدمات والمنتجات بمعايير Kayan.
+- [`Kayan UI Component Extractor`](./03-UI-UX-Design/kayan-ui-component-extractor/SKILL.md): استخراج المكونات والحركات والتأثيرات وفق عقد Kayan مع فحص الترخيص والتوكنز.
+- [`Kayan Component Catalog Maintainer`](./03-UI-UX-Design/kayan-component-catalog-maintainer/SKILL.md): تحديث كتالوج المكونات والمصادر والتوكنز وسجلات الترحيل.
 - [منهج سالم للتسليم](./01-Core-Workflows/salem-eight-step-delivery/SKILL.md): ثماني خطوات من المعمارية إلى التحقق بعد النشر، مع مرجع اختياري لتكليف Paperclip واحد.
 - [اختبار رحلات المستخدم بـPlaywright](./15-Testing-QA/playwright-testing/SKILL.md): قبول المسارات الفعلية على الجوال والكمبيوتر مع أدلة وحالات PASS / FAIL / BLOCKED.
 - [قياس الأداء قبل التوسّع](./02-Architecture-Quality/performance-optimization/SKILL.md): قارن خط أساس لصفحات وصور وAPI وقاعدة البيانات قبل تغيير البنية.

@@ -1,9 +1,9 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "catalog": "KAYANSTOR/kayan-skill",
-  "all_skill_count": 621,
-  "skill_count": 521,
+  "all_skill_count": 624,
+  "skill_count": 524,
   "duplicate_count": 100,
   "agent_read_policy": "READ_INDEX_FIRST__LOAD_ONE_EXACT_SKILL_ONLY",
   "deduplication_policy": "ONE_CANONICAL_SKILL_PER_NORMALIZED_NAME",
@@ -1202,6 +1202,117 @@
     }
   ],
   "skills": [
+    {
+      "id": "03-UI-UX-Design/kayan-component-catalog-maintainer",
+      "name": "Kayan Component Catalog Maintainer",
+      "description": "أدر كتالوج مكونات Kayan-UI وتوكنزه وسجل مصادره وترحيلاته.",
+      "summary": "أدر كتالوج مكونات Kayan-UI وتوكنزه وسجل مصادره وترحيلاته.",
+      "keywords": [
+        "kayan",
+        "component",
+        "catalog",
+        "maintainer"
+      ],
+      "path": "03-UI-UX-Design/kayan-component-catalog-maintainer/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "scope": "first-party",
+      "discoverable_by_default": true,
+      "content_sha256": "7e5596bc2e4f13c1cd42e38086b0affc5efe6f5279296782be9cd1d57240ffe0",
+      "when_to_use": "أدر كتالوج مكونات Kayan-UI وتوكنزه وسجل مصادره وترحيلاته.",
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent",
+        "web"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "https://github.com/KAYANSTOR/kayan-skill",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": "Kayan proprietary",
+        "copied_verbatim": false,
+        "last_reviewed": "2026-12-19"
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-19",
+        "notes": "Added with indexed path and validated frontmatter."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/kayan-ui-component-extractor",
+      "name": "Kayan UI Component Extractor",
+      "description": "استخرج مكونات UI والأنماط والحركات من موقع أو مستودع إلى Kayan-UI وفق عقد AGENT_EXTRACTION_CONTRACT.",
+      "summary": "استخرج مكونات UI والأنماط والحركات من موقع أو مستودع إلى Kayan-UI وفق عقد AGENT_EXTRACTION_CONTRACT.",
+      "keywords": [
+        "kayan",
+        "ui",
+        "component",
+        "extractor"
+      ],
+      "path": "03-UI-UX-Design/kayan-ui-component-extractor/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "scope": "first-party",
+      "discoverable_by_default": true,
+      "content_sha256": "86b3c43ce96a95da97b4350adb1a2b0b00c4be493f5d1d969365e70b75c824ae",
+      "when_to_use": "استخرج مكونات UI والأنماط والحركات من موقع أو مستودع إلى Kayan-UI وفق عقد AGENT_EXTRACTION_CONTRACT.",
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent",
+        "web"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "https://github.com/KAYANSTOR/kayan-skill",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": "Kayan proprietary",
+        "copied_verbatim": false,
+        "last_reviewed": "2026-12-19"
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-19",
+        "notes": "Added with indexed path and validated frontmatter."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/kayan-rvios-design-system",
+      "name": "Kayan RVIOS Design System",
+      "description": "صمّم واجهات عربية RTL احترافية مستوحاة من لغة RVIOS مع توكنز Kayan ومكونات قابلة لإعادة الاستخدام.",
+      "summary": "صمّم واجهات عربية RTL احترافية مستوحاة من لغة RVIOS مع توكنز Kayan ومكونات قابلة لإعادة الاستخدام.",
+      "keywords": [
+        "kayan",
+        "rvios",
+        "design",
+        "system"
+      ],
+      "path": "03-UI-UX-Design/kayan-rvios-design-system/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "scope": "first-party",
+      "discoverable_by_default": true,
+      "content_sha256": "d295b1e0db82750d71aca06e7794221f706197c90cf21bb4630985e11025cf73",
+      "when_to_use": "صمّم واجهات عربية RTL احترافية مستوحاة من لغة RVIOS مع توكنز Kayan ومكونات قابلة لإعادة الاستخدام.",
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent",
+        "web"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "https://github.com/KAYANSTOR/kayan-skill",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": "Kayan proprietary",
+        "copied_verbatim": false,
+        "last_reviewed": "2026-12-19"
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-19",
+        "notes": "Added with indexed path and validated frontmatter."
+      }
+    },
     {
       "id": "01-Core-Workflows/alibaba-open-code-review/open-code-review-delegate",
       "name": "open-code-review-delegate",
