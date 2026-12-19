@@ -1,0 +1,13 @@
+{
+  "source": {"id":"rvios-site-ar","url":"https://www.rvios.com/ar","license":"Unknown/Proprietary reference","status":"external-reference","observed_on":"2026-12-19"},
+  "components": [
+    {"id":"rvios-hero","kind":"pattern","category":"marketing","intent":"hero with promise, primary CTA, secondary work CTA, and capability switcher","states":["default","active","keyboard-focus"],"platforms":["web"],"reuse":["button","adaptive-grid"],"evidence":"observed"},
+    {"id":"rvios-service-rail","kind":"pattern","category":"navigation","intent":"switch between three capability narratives","states":["default","active","disabled"],"platforms":["web"],"reuse":["adaptive-navigation"],"evidence":"observed"},
+    {"id":"rvios-trust-metrics","kind":"pattern","category":"data-display","intent":"availability, latency, backup and pending updates","states":["default","loading","error"],"platforms":["web"],"reuse":["metric-card","state-panel"],"evidence":"observed"},
+    {"id":"rvios-service-list","kind":"pattern","category":"content","intent":"numbered service list with detail links","states":["default","hover","focus"],"platforms":["web"],"reuse":["card","button"],"evidence":"observed"},
+    {"id":"rvios-product-showcase","kind":"pattern","category":"marketing","intent":"owned products with benefit, feature list and action","states":["default","hover","focus"],"platforms":["web"],"reuse":["card","adaptive-grid"],"evidence":"observed"},
+    {"id":"rvios-process-timeline","kind":"pattern","category":"content","intent":"five-stage path from understanding to care","states":["default","active"],"platforms":["web"],"reuse":["adaptive-grid"],"evidence":"observed"},
+    {"id":"rvios-testimonial","kind":"pattern","category":"feedback","intent":"quote, person, role and project link","states":["default"],"platforms":["web"],"reuse":["card"],"evidence":"observed"},
+    {"id":"rvios-whatsapp-cta","kind":"component","category":"actions","intent":"explicit external WhatsApp contact action","states":["default","focus","disabled"],"platforms":["web"],"reuse":["button"],"evidence":"observed"}
+  ]
+}
