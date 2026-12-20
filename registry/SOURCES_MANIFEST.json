@@ -692,6 +692,16 @@
       "commit_or_tag": "774c8d4fc9d4f81b533c97575389df4531facba9",
       "license": "MIT",
       "notes": "Complete upstream tree imported under 03-UI-UX-Design/ditto; original SKILL.md preserved as UPSTREAM-SKILL.md; active skill adds local safety and coverage contract; LICENSE and NOTICE retained."
+    },
+    {
+      "repository": "https://github.com/mohamedabdou-ai/reel-studio",
+      "categories": [
+        "07-SEO-Marketing"
+      ],
+      "status": "reference-only",
+      "commit_or_tag": "787910290d8c27890c17f8b7c590013dda5db2f6",
+      "license": "Apache-2.0 (upstream code only; see NOTICE for third-party terms)",
+      "notes": "Optional reference for the local brand-reel-pilot workflow. No vendored code, media, or installer. Verify Remotion eligibility separately."
     }
   ]
 }
