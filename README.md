@@ -1,8 +1,10 @@
 # كتالوج مهارات الذكاء الاصطناعي
 
-هذا المستودع كتالوج مهارات، وليس ملفًا يُقرأ كاملًا عند كل مهمة. يجب على الوكيل قراءة الفهرس فقط أولًا، ثم اختيار وقراءة المهارة اللازمة وحدها. يعرض الفهرس نسخة canonical واحدة لكل مهارة؛ وعند التكرار يعتمد النسخة النشطة والأكثر اكتمالًا.
+> **خاص ومملوك لـ Kayan Soft. ممنوع الاستخدام أو النسخ أو النقل أو إعادة التوزيع أو الـFork أو الاستخراج أو دمج أي محتوى مملوك لكيان في مشروع آخر دون إذن كتابي مسبق.** راجع [PROPRIETARY_NOTICE.md](./PROPRIETARY_NOTICE.md) و[LICENSE](./LICENSE).
 
-## الاستخدام الإلزامي للوكيل
+هذا المستودع كتالوج مهارات، وليس ملفًا يُقرأ كاملًا عند كل مهمة. يجب على الوكيل المصرح له من Kayan Soft قراءة الفهرس فقط أولًا، ثم اختيار وقراءة المهارة اللازمة وحدها. يعرض الفهرس نسخة canonical واحدة لكل مهارة؛ وعند التكرار يعتمد النسخة النشطة والأكثر اكتمالًا.
+
+## الاستخدام الإلزامي للوكيل المصرح له
 
 ```bash
 # 1) الاختيار من الفهرس فقط — لا يفتح أي SKILL.md
@@ -13,6 +15,8 @@ scripts/load-skill 03-UI-UX-Design/frontend-design
 ```
 
 ممنوع منعًا باتًا قراءة جميع ملفات `SKILL.md` أو استخدام بحث تكراري لاكتشافها. لا تقرأ `upstream-addons/` أو مراجع المهارات الأخرى. راجع [سياسة اكتشاف المهارات](./00-MASTER/STRICT_SKILL_DISCOVERY_POLICY.md) قبل الدمج مع أي وكيل.
+
+> **تنبيه ترخيص:** بعض المهارات أو المراجع أو الإضافات واردة من مشاريع خارجية. تلك المواد تبقى خاضعة لتراخيص أصحابها الأصليين، ولا يشملها منع Kayan Soft إلا بقدر ما تملكه Kayan Soft من إضافات أو تعديلات أصلية عليها.
 
 فهرس مبسط لمهارات الوكيل ومجالات استخدامها:
 
@@ -27,7 +31,7 @@ scripts/load-skill 03-UI-UX-Design/frontend-design
 - [`Frontend Design`](./03-UI-UX-Design/frontend-design/SKILL.md): مهارة Anthropic الرسمية المحفوظة محليًا، لتصميم واجهات متمايزة ومتقنة.
 - [`Kayan RVIOS Design System`](./03-UI-UX-Design/kayan-rvios-design-system/SKILL.md): تصميم واجهات عربية RTL وبناء صفحات الخدمات والمنتجات بمعايير Kayan.
 - [`Kayan UI Component Extractor`](./03-UI-UX-Design/kayan-ui-component-extractor/SKILL.md): استخراج المكونات والحركات والتأثيرات وفق عقد Kayan مع فحص الترخيص والتوكنز.
-- [`Kayan Component Catalog Maintainer`](./03-UI-UX-Design/kayan-component-catalog-maintainer/SKILL.md): تحديث كتالوج المكونات والمصادر والتوكنز وسجلات الترحيل.
+- [`Kayan Component Catalog Maintainer`](./03-UI-UX-Design/kayan-ui-component-catalog-maintainer/SKILL.md): تحديث كتالوج المكونات والمصادر والتوكنز وسجلات الترحيل.
 - [منهج سالم للتسليم](./01-Core-Workflows/salem-eight-step-delivery/SKILL.md): ثماني خطوات من المعمارية إلى التحقق بعد النشر، مع مرجع اختياري لتكليف Paperclip واحد.
 - [اختبار رحلات المستخدم بـPlaywright](./15-Testing-QA/playwright-testing/SKILL.md): قبول المسارات الفعلية على الجوال والكمبيوتر مع أدلة وحالات PASS / FAIL / BLOCKED.
 - [قياس الأداء قبل التوسّع](./02-Architecture-Quality/performance-optimization/SKILL.md): قارن خط أساس لصفحات وصور وAPI وقاعدة البيانات قبل تغيير البنية.
@@ -50,7 +54,6 @@ scripts/load-skill 03-UI-UX-Design/frontend-design
 - [`CHANGELOG.md`](./CHANGELOG.md): سجل تغييرات الكتالوج وإصداراته.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md): قواعد إضافة المهارات وتحديث المصادر.
 - [`SECURITY.md`](./SECURITY.md): سياسة الإبلاغ والتعامل مع المخاطر.
-
 - [`DOCUMENTATION.md`](./DOCUMENTATION.md): دليل الدمج والتثبيت وإدارة المجموعات الثماني والتحقق الآلي.
 
 للاطلاع على قواعد العمل العامة للوكيل، راجع [`MASTER_AGENT_INSTRUCTIONS.md`](./MASTER_AGENT_INSTRUCTIONS.md).
