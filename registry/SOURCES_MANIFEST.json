@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-22",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -80,11 +80,15 @@
     {
       "repository": "https://github.com/anthropics/skills",
       "categories": [
-        "03-UI-UX-Design"
+        "01-Core-Workflows",
+        "03-UI-UX-Design",
+        "05-AI-Infrastructure",
+        "15-Testing-QA"
       ],
-      "status": "copied-selected",
-      "commit_or_tag": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "license": "not found in shallow clone; review upstream"
+      "status": "reviewed-already-present",
+      "commit_or_tag": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Per-skill LICENSE.txt and THIRD_PARTY_NOTICES.md",
+      "notes": "Reviewed all 20 skills; active catalog already contains the applicable skills and archive contains duplicates, so no duplicate copies were added."
     },
     {
       "repository": "https://github.com/emilkowalski/skills",
@@ -346,12 +350,12 @@
     {
       "repository": "https://github.com/anthropics/claude-plugins-official",
       "categories": [
-        "08-Security-Auditing"
+        "05-AI-Infrastructure"
       ],
       "status": "copied-selected",
-      "commit_or_tag": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
-      "license": "see copied plugin LICENSE and NOTICE.md",
-      "notes": "Copied plugins/claude-security at version 0.13.1; review upstream changes before updating."
+      "commit_or_tag": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "license": "Apache-2.0 (repository/plugin LICENSE)",
+      "notes": "Selected build-mcp-app, build-mcpb, plugin-structure, and skill-development; rejected examples, domain-specific manufacturing material, and overlaps."
     },
     {
       "repository": "https://github.com/mattpocock/skills",
@@ -692,6 +696,49 @@
       "commit_or_tag": "774c8d4fc9d4f81b533c97575389df4531facba9",
       "license": "MIT",
       "notes": "Complete upstream tree imported under 03-UI-UX-Design/ditto; original SKILL.md preserved as UPSTREAM-SKILL.md; active skill adds local safety and coverage contract; LICENSE and NOTICE retained."
+    },
+    {
+      "repository": "https://github.com/google/skills",
+      "categories": [
+        "05-AI-Infrastructure",
+        "12-DevOps-Cloud",
+        "14-API-Integrations"
+      ],
+      "status": "copied-selected",
+      "commit_or_tag": "50f46fa074ee77168d1d3ea8b01bc859b33a95be",
+      "license": "Apache-2.0 (upstream LICENSE)",
+      "notes": "Selected 5 unique, high-value skills; 245 other Google skills rejected or deferred for duplication, narrow scope, or insufficient evidence."
+    },
+    {
+      "repository": "https://github.com/google-gemini/gemini-skills",
+      "categories": [
+        "05-AI-Infrastructure"
+      ],
+      "status": "reviewed-rejected",
+      "commit_or_tag": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "license": "Apache-2.0 (upstream LICENSE)",
+      "notes": "Reviewed 6 skills; no additional active skill selected because Gemini API coverage was represented by selected Google gemini-api or was too provider-specific/preview-oriented."
+    },
+    {
+      "repository": "https://github.com/google-gemini/gemini-cli",
+      "categories": [
+        "01-Core-Workflows",
+        "02-Architecture-Quality"
+      ],
+      "status": "reviewed-rejected",
+      "commit_or_tag": "153967b395520a79fb9c1839eaa47c0fb73764c",
+      "license": "Apache-2.0 (upstream LICENSE)",
+      "notes": "Reviewed 25 embedded/example skills; rejected examples and overlaps with existing review/PR/workflow skills."
+    },
+    {
+      "repository": "https://github.com/anthropics/claude-code",
+      "categories": [
+        "01-Core-Workflows"
+      ],
+      "status": "reviewed-rejected",
+      "commit_or_tag": "5871ec6ea95113fc2d9de352db98b91eb6a48862",
+      "license": "Apache-2.0 (LICENSE.md)",
+      "notes": "No standalone SKILL.md files; repository is implementation/documentation rather than a skill source for this catalog."
     }
   ]
 }

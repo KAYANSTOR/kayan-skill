@@ -35,8 +35,8 @@ class CatalogTests(unittest.TestCase):
         registry = json.loads((ROOT / "registry" / "SKILLS_REGISTRY.json").read_text(encoding="utf-8"))
         actual = list(ROOT.rglob("SKILL.md"))
         self.assertEqual(registry["all_skill_count"], len(actual))
-        self.assertEqual(registry["skill_count"], 521)
-        self.assertEqual(len(registry["skills"]), 521)
+        self.assertEqual(registry["skill_count"], 533)
+        self.assertEqual(len(registry["skills"]), 533)
         self.assertEqual(registry["duplicate_count"], 100)
 
     def test_registry_has_one_canonical_entry_per_normalized_name(self) -> None:
