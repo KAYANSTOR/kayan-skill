@@ -1,5 +1,22 @@
-Copyright (c) 2026 Kayan Soft
+Copyright (c) 2026 Kayan Soft. All rights reserved.
 
-The catalog's original documentation, policies, scripts, tests, and authored metadata are provided for use by Kayan Soft under the terms approved by the repository owner.
+PROPRIETARY AND CONFIDENTIAL — NO LICENSE GRANTED
 
-Files copied from upstream projects retain their original copyright and license terms. Consult the source repository and the per-skill LICENSE files before redistribution or commercial use. This file does not relicense upstream material.
+This repository and all Kayan Soft-authored source code, documentation, designs, assets, prompts, workflows, metadata, tests, scripts, components, and derivative materials are proprietary to Kayan Soft.
+
+Unless Kayan Soft gives prior written authorization, you may NOT, in whole or in part:
+
+- use, execute, copy, reproduce, download, clone, fork, mirror, scrape, extract, or index the proprietary material;
+- modify, adapt, translate, derive from, reverse engineer, or incorporate it into another project, product, dataset, model, agent, service, or repository;
+- publish, distribute, redistribute, sublicense, sell, rent, lend, disclose, share, transfer, transmit, or make it available to any third party;
+- use it for commercial, internal, educational, benchmarking, training, evaluation, AI/model training, retrieval, agent tooling, or competitive purposes.
+
+Possession of, access to, or visibility of this repository does not grant any license or permission. All permissions must be explicit and in writing from Kayan Soft.
+
+THIRD-PARTY MATERIALS
+
+This notice applies only to material owned by Kayan Soft. Third-party and upstream materials remain governed by their respective copyright notices and license terms. Nothing in this notice revokes, narrows, or relicenses rights that Kayan Soft does not own or rights already granted by an applicable third-party license.
+
+If you received this repository or any proprietary portion without authorization, you are not permitted to use or redistribute it and should delete your copy.
+
+For authorization, contact the repository owner through the official KAYANSTOR GitHub organization.
