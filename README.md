@@ -22,6 +22,7 @@ scripts/load-skill 03-UI-UX-Design/frontend-design
 - [`تقسيم الشاشات لمشاريع لوحة الإدارات`](./03-UI-UX-Design/admin-dashboard-screen-layout/SKILL.md): قواعد عامة لتوزيع مكونات الشاشات الإدارية والتنقل والقوائم والتفاصيل والإعدادات على الجوال وسطح المكتب دون فرض هوية بصرية.
 - [`Kayan Flutter Toolkit`](./03-UI-UX-Design/kayan-flutter-toolkit/SKILL.md): مهارة توجيه إلى مستودع Flutter الخاص، لاختيار المهارات والمكونات المناسبة دون تكرار الأرشيف.
 - [`design-tools/`](./03-UI-UX-Design/design-tools/): مهارات الألوان، التوكنات، أصول الشعارات، تدقيق التباين، واستكشاف أزواج الخطوط، مع لقطات المصادر في [`upstream-addons/design-tools/`](./upstream-addons/design-tools/).
+- [مرجع اختياري: Awesome Design MD](./upstream-addons/awesome-design-md/README.md): مجموعة 134 وثيقة `DESIGN.md` للاستلهام من الأنماط؛ ليست مهارة نشطة ولا تصريحًا بنسخ هويات العلامات أو أصولها. راجع [سجل المصدر والترخيص](./UPSTREAM_ADDONS.md#10-voltagentawesome-design-md).
 - [`Image to Code`](./03-UI-UX-Design/image-to-code/SKILL.md): مهارة كيان الأصلية لتحويل الصور إلى واجهات قابلة للدمج والمقارنة البصرية الدقيقة، دون تغيير منطق الأعمال.
 - [`Frontend Design`](./03-UI-UX-Design/frontend-design/SKILL.md): مهارة Anthropic الرسمية المحفوظة محليًا، لتصميم واجهات متمايزة ومتقنة.
 - [`Kayan RVIOS Design System`](./03-UI-UX-Design/kayan-rvios-design-system/SKILL.md): تصميم واجهات عربية RTL وبناء صفحات الخدمات والمنتجات بمعايير Kayan.

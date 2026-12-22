@@ -739,6 +739,18 @@
       "commit_or_tag": "5871ec6ea95113fc2d9de352db98b91eb6a48862",
       "license": "Apache-2.0 (LICENSE.md)",
       "notes": "No standalone SKILL.md files; repository is implementation/documentation rather than a skill source for this catalog."
+    },
+    {
+      "repository": "https://github.com/VoltAgent/awesome-design-md",
+      "categories": [
+        "03-UI-UX-Design",
+        "upstream-addons"
+      ],
+      "status": "reference-only-snapshot",
+      "commit_or_tag": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+      "license": "MIT (upstream repository); source README disclaims ownership of referenced brands' visual identities",
+      "upstream_path": "upstream-addons/awesome-design-md",
+      "notes": "Optional, non-active reference snapshot of 134 DESIGN.md analyses. LICENSE and upstream README retained; do not auto-load, treat as a skill, or copy brand identities/assets into projects. No upstream scripts run."
     }
   ]
 }

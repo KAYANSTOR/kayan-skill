@@ -83,11 +83,19 @@
 - Commit: `5d7d85ef32ade08dd4265cb678af8357ca6e6098`
 - الترخيص المعلن عبر GitHub: `MIT`
 
-### 10. [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
+### 10. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+
+مرجع اختياري يضم 134 وثيقة `DESIGN.md` تحلل أنماط وتصميم مواقع عامة. هذه لقطة مرجعية وليست مهارة نشطة، ولا تُحمّل أو تُشغّل تلقائيًا. استلهم الأنماط العامة فقط؛ لا تنسخ هوية علامة أو أصولها إلى مشروع، وراجع حقوق كل أصل قبل إعادة الاستخدام. يصرّح المصدر بأنه لا يدّعي ملكية الهوية البصرية للمواقع، وأن الوثائق مقدمة كما هي.
+
+- المسار المحلي: `upstream-addons/awesome-design-md/`
+- Commit المصدر: `990a5dcc995de6690a4af28ad65c2cad0b2eb475`
+- الترخيص المعلن للمستودع: `MIT`؛ احتُفظ بملفي `LICENSE` و`README.md` الأصليين.
+- لم تُضف أي مهارة إلى الفهرس النشط، ولم تُشغّل سكربتات المصدر.
+
+### 11. [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
 
 استوديو ألعاب كامل داخل Claude Code بمهارات التخطيط والتصميم والبرمجة والاختبار، ومنها prototype.
 
 - المسار المحلي: `upstream-addons/Claude-Code-Game-Studios/`
 - Commit: `abc0de79d6ceb0b5d7aa693945849b3937afbe6a`
 - الترخيص المعلن عبر GitHub: `MIT`
-
