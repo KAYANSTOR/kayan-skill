@@ -1,9 +1,9 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "catalog": "KAYANSTOR/kayan-skill",
-  "all_skill_count": 633,
-  "skill_count": 533,
+  "all_skill_count": 634,
+  "skill_count": 534,
   "duplicate_count": 100,
   "agent_read_policy": "READ_INDEX_FIRST__LOAD_ONE_EXACT_SKILL_ONLY",
   "deduplication_policy": "ONE_CANONICAL_SKILL_PER_NORMALIZED_NAME",
@@ -1293,7 +1293,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1375,7 +1375,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1496,7 +1496,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1574,7 +1574,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1713,7 +1713,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1780,7 +1780,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1829,7 +1829,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1903,7 +1903,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -1966,7 +1966,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2040,7 +2040,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2100,7 +2100,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2174,7 +2174,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2255,7 +2255,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2341,7 +2341,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2403,7 +2403,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2487,7 +2487,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2544,7 +2544,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2611,7 +2611,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2665,7 +2665,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2724,7 +2724,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2790,7 +2790,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2850,7 +2850,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2916,7 +2916,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -2984,7 +2984,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3044,7 +3044,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3097,7 +3097,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3151,7 +3151,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3204,7 +3204,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3273,7 +3273,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3328,7 +3328,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3392,7 +3392,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3464,7 +3464,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3543,7 +3543,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3625,7 +3625,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3713,7 +3713,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3800,7 +3800,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3872,7 +3872,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -3934,7 +3934,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4011,7 +4011,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4069,7 +4069,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4139,7 +4139,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4204,7 +4204,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4272,7 +4272,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4341,7 +4341,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4444,7 +4444,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4514,7 +4514,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4588,7 +4588,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4664,7 +4664,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4732,7 +4732,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4795,7 +4795,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -4946,7 +4946,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5031,7 +5031,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5105,7 +5105,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5180,7 +5180,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5257,7 +5257,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5330,7 +5330,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5407,7 +5407,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5480,7 +5480,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5555,7 +5555,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5629,7 +5629,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5739,7 +5739,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5838,7 +5838,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -5921,7 +5921,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6019,7 +6019,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6082,7 +6082,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6163,7 +6163,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6234,7 +6234,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6318,7 +6318,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6399,7 +6399,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6477,7 +6477,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6586,7 +6586,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6719,7 +6719,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6810,7 +6810,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6927,7 +6927,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -6997,7 +6997,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7121,7 +7121,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7189,7 +7189,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7267,7 +7267,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7342,7 +7342,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7414,7 +7414,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7489,7 +7489,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7568,7 +7568,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7688,7 +7688,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7783,7 +7783,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7860,7 +7860,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -7962,7 +7962,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8075,7 +8075,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8202,7 +8202,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8268,7 +8268,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8358,7 +8358,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8438,7 +8438,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8506,7 +8506,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8580,7 +8580,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8651,7 +8651,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8722,7 +8722,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8790,7 +8790,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8854,7 +8854,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8919,7 +8919,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -8973,7 +8973,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9027,7 +9027,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9081,7 +9081,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9135,7 +9135,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9189,7 +9189,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9243,7 +9243,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9297,7 +9297,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9351,7 +9351,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9405,7 +9405,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9478,7 +9478,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9542,7 +9542,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9619,7 +9619,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9693,7 +9693,85 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
+        "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
+      }
+    },
+    {
+      "id": "03-UI-UX-Design/reusable-mobile-design-system",
+      "name": "reusable-mobile-design-system",
+      "description": "نظام تصميم عملي لواجهات تطبيقات الجوال العربية وFlutter مستخلص من أنماط واجهة متماسكة وقابلة لإعادة الاستخدام. استخدمه عند بناء الشاشات، الثيم، البطاقات، التنقل، النماذج والحركات، أو توحيد واجهة مشروع قائم مع دعم RTL والوضعين الفاتح والداكن.",
+      "summary": "نظام تصميم عملي لواجهات تطبيقات الجوال العربية وFlutter مستخلص من أنماط واجهة متماسكة وقابلة لإعادة الاستخدام. استخدمه عند بناء الشاشات، الثيم، البطاقات، التنقل، النماذج والحركات، أو توحيد واجهة مشروع قائم مع دعم RTL والوضعين الفاتح والداكن.",
+      "keywords": [
+        "03",
+        "brand",
+        "design",
+        "frontend",
+        "interface",
+        "mobile",
+        "reusable",
+        "rtl",
+        "system",
+        "ui",
+        "ux",
+        "visual",
+        "أنماط",
+        "أو",
+        "استخدمه",
+        "الاستخدام",
+        "البطاقات،",
+        "التنقل،",
+        "الثيم،",
+        "الجوال",
+        "الشاشات،",
+        "العربية",
+        "الفاتح",
+        "النماذج",
+        "بناء",
+        "تصميم",
+        "تطبيقات",
+        "توحيد",
+        "دعم",
+        "عملي",
+        "عند",
+        "قائم",
+        "لإعادة",
+        "لواجهات",
+        "متماسكة",
+        "مستخلص",
+        "مشروع",
+        "مع",
+        "من",
+        "نظام",
+        "وflutter",
+        "واجهة",
+        "والحركات،",
+        "والداكن",
+        "والوضعين",
+        "وقابلة"
+      ],
+      "path": "03-UI-UX-Design/reusable-mobile-design-system/SKILL.md",
+      "category": "03-UI-UX-Design",
+      "scope": "active-catalog",
+      "discoverable_by_default": true,
+      "content_sha256": "c54a48fe1edf365e4293b386d2c4340396bac232be66f8376068e9440d4afb14",
+      "when_to_use": null,
+      "required_tools": [],
+      "supported_platforms": [
+        "generic-agent"
+      ],
+      "dependencies": [],
+      "source": {
+        "repository": "Multiple upstream UI/UX repositories and documented libraries; see registry/SOURCES_MANIFEST.json",
+        "upstream_path": null,
+        "commit_or_tag": null,
+        "license": null,
+        "copied_verbatim": true,
+        "last_reviewed": null
+      },
+      "verification": {
+        "status": "catalog-validated",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9768,7 +9846,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9860,7 +9938,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9920,7 +9998,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -9988,7 +10066,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10087,7 +10165,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10146,7 +10224,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10234,7 +10312,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10335,7 +10413,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10436,7 +10514,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10505,7 +10583,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10579,7 +10657,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10654,7 +10732,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10715,7 +10793,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10867,7 +10945,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -10960,7 +11038,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11048,7 +11126,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11137,7 +11215,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11210,7 +11288,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11285,7 +11363,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11340,7 +11418,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11454,7 +11532,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11574,7 +11652,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11636,7 +11714,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11695,7 +11773,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11758,7 +11836,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11821,7 +11899,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11882,7 +11960,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -11943,7 +12021,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12007,7 +12085,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12070,7 +12148,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12133,7 +12211,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12194,7 +12272,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12253,7 +12331,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12314,7 +12392,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12373,7 +12451,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12442,7 +12520,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12504,7 +12582,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12566,7 +12644,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12626,7 +12704,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12689,7 +12767,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12749,7 +12827,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12819,7 +12897,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12879,7 +12957,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -12955,7 +13033,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13021,7 +13099,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13084,7 +13162,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13149,7 +13227,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13214,7 +13292,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13273,7 +13351,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13333,7 +13411,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13397,7 +13475,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13461,7 +13539,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13521,7 +13599,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13583,7 +13661,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13668,7 +13746,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13732,7 +13810,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13796,7 +13874,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13857,7 +13935,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13921,7 +13999,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -13983,7 +14061,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14048,7 +14126,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14109,7 +14187,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14168,7 +14246,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14231,7 +14309,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14293,7 +14371,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14358,7 +14436,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14420,7 +14498,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14534,7 +14612,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14616,7 +14694,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14678,7 +14756,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14769,7 +14847,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14829,7 +14907,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14893,7 +14971,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -14957,7 +15035,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15028,7 +15106,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15095,7 +15173,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15170,7 +15248,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15238,7 +15316,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15317,7 +15395,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15394,7 +15472,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15454,7 +15532,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15523,7 +15601,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15594,7 +15672,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15675,7 +15753,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15739,7 +15817,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15827,7 +15905,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15906,7 +15984,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -15977,7 +16055,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16059,7 +16137,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16117,7 +16195,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16182,7 +16260,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16245,7 +16323,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16317,7 +16395,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16379,7 +16457,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16459,7 +16537,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16521,7 +16599,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16583,7 +16661,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16654,7 +16732,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16752,7 +16830,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16830,7 +16908,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16896,7 +16974,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -16999,7 +17077,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17073,7 +17151,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17191,7 +17269,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17254,7 +17332,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17355,7 +17433,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17453,7 +17531,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17567,7 +17645,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17648,7 +17726,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17760,7 +17838,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17859,7 +17937,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -17933,7 +18011,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18045,7 +18123,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18099,7 +18177,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18204,7 +18282,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18300,7 +18378,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18360,7 +18438,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18424,7 +18502,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18486,7 +18564,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18549,7 +18627,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18613,7 +18691,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18674,7 +18752,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18737,7 +18815,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18789,7 +18867,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18837,7 +18915,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18886,7 +18964,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18935,7 +19013,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -18984,7 +19062,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19031,7 +19109,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19080,7 +19158,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19128,7 +19206,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19177,7 +19255,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19227,7 +19305,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19294,7 +19372,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19368,7 +19446,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19440,7 +19518,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19504,7 +19582,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19576,7 +19654,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19642,7 +19720,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19687,7 +19765,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19733,7 +19811,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19780,7 +19858,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19826,7 +19904,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19870,7 +19948,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19917,7 +19995,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -19962,7 +20040,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20007,7 +20085,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20053,7 +20131,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20116,7 +20194,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20189,7 +20267,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20234,7 +20312,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20280,7 +20358,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20326,7 +20404,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20373,7 +20451,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20419,7 +20497,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20465,7 +20543,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20512,7 +20590,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20558,7 +20636,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20604,7 +20682,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20649,7 +20727,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20695,7 +20773,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20810,7 +20888,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20876,7 +20954,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20941,7 +21019,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -20990,7 +21068,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21037,7 +21115,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21086,7 +21164,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21171,7 +21249,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21265,7 +21343,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21312,7 +21390,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21360,7 +21438,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21406,7 +21484,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21456,7 +21534,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21505,7 +21583,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21553,7 +21631,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21620,7 +21698,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21669,7 +21747,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21716,7 +21794,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21764,7 +21842,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21811,7 +21889,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21857,7 +21935,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21901,7 +21979,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21949,7 +22027,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -21995,7 +22073,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22041,7 +22119,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22085,7 +22163,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22132,7 +22210,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22202,7 +22280,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22250,7 +22328,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22354,7 +22432,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22399,7 +22477,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22447,7 +22525,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22493,7 +22571,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22539,7 +22617,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22584,7 +22662,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22630,7 +22708,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22676,7 +22754,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22725,7 +22803,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22771,7 +22849,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22816,7 +22894,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22883,7 +22961,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22944,7 +23022,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -22991,7 +23069,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23039,7 +23117,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23084,7 +23162,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23129,7 +23207,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23177,7 +23255,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23225,7 +23303,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23274,7 +23352,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23330,7 +23408,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23400,7 +23478,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23445,7 +23523,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23492,7 +23570,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23540,7 +23618,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23587,7 +23665,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23633,7 +23711,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23684,7 +23762,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23732,7 +23810,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23778,7 +23856,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23826,7 +23904,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23875,7 +23953,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -23939,7 +24017,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24018,7 +24096,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24087,7 +24165,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24134,7 +24212,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24183,7 +24261,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24230,7 +24308,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24275,7 +24353,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24321,7 +24399,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24366,7 +24444,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24414,7 +24492,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24463,7 +24541,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24511,7 +24589,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24560,7 +24638,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24606,7 +24684,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24652,7 +24730,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24700,7 +24778,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24745,7 +24823,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24795,7 +24873,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24842,7 +24920,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24889,7 +24967,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24936,7 +25014,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -24983,7 +25061,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25028,7 +25106,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25075,7 +25153,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25143,7 +25221,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25205,7 +25283,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25278,7 +25356,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25336,7 +25414,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25386,7 +25464,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25446,7 +25524,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25498,7 +25576,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25552,7 +25630,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25609,7 +25687,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25662,7 +25740,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25727,7 +25805,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25779,7 +25857,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25838,7 +25916,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25887,7 +25965,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25946,7 +26024,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -25995,7 +26073,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26050,7 +26128,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26122,7 +26200,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26189,7 +26267,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26257,7 +26335,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26329,7 +26407,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26388,7 +26466,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26443,7 +26521,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26511,7 +26589,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26562,7 +26640,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26623,7 +26701,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26673,7 +26751,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26727,7 +26805,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26782,7 +26860,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26836,7 +26914,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26888,7 +26966,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -26942,7 +27020,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27002,7 +27080,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27058,7 +27136,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27111,7 +27189,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27163,7 +27241,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27212,7 +27290,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27268,7 +27346,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27322,7 +27400,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27393,7 +27471,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27482,7 +27560,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27540,7 +27618,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27597,7 +27675,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27655,7 +27733,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27705,7 +27783,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27759,7 +27837,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27813,7 +27891,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27869,7 +27947,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27929,7 +28007,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -27978,7 +28056,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28041,7 +28119,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28097,7 +28175,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28154,7 +28232,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28212,7 +28290,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28269,7 +28347,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28322,7 +28400,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28377,7 +28455,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28457,7 +28535,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28523,7 +28601,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28592,7 +28670,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28645,7 +28723,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28702,7 +28780,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28758,7 +28836,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28813,7 +28891,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28867,7 +28945,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28925,7 +29003,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -28983,7 +29061,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29037,7 +29115,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29092,7 +29170,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29146,7 +29224,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29205,7 +29283,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29263,7 +29341,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29319,7 +29397,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29378,7 +29456,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29439,7 +29517,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29498,7 +29576,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29558,7 +29636,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29614,7 +29692,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29735,7 +29813,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29792,7 +29870,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29854,7 +29932,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -29928,7 +30006,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30018,7 +30096,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30095,7 +30173,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30139,7 +30217,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30223,7 +30301,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30290,7 +30368,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30348,7 +30426,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30395,7 +30473,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30444,7 +30522,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30546,7 +30624,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30616,7 +30694,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30681,7 +30759,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30758,7 +30836,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30816,7 +30894,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30900,7 +30978,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -30965,7 +31043,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31036,7 +31114,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31101,7 +31179,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31161,7 +31239,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31233,7 +31311,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31324,7 +31402,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31419,7 +31497,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31505,7 +31583,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31582,7 +31660,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31628,7 +31706,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31714,7 +31792,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31782,7 +31860,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31849,7 +31927,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31905,7 +31983,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -31962,7 +32040,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32043,7 +32121,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32122,7 +32200,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32176,7 +32254,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32240,7 +32318,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32305,7 +32383,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32371,7 +32449,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32437,7 +32515,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32498,7 +32576,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32557,7 +32635,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32622,7 +32700,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32684,7 +32762,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32762,7 +32840,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32870,7 +32948,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -32949,7 +33027,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33077,7 +33155,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33204,7 +33282,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33310,7 +33388,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33431,7 +33509,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33486,7 +33564,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33546,7 +33624,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33600,7 +33678,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33664,7 +33742,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33722,7 +33800,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33776,7 +33854,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33833,7 +33911,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33880,7 +33958,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -33955,7 +34033,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34008,7 +34086,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34085,7 +34163,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34159,7 +34237,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34236,7 +34314,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34317,7 +34395,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34386,7 +34464,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34458,7 +34536,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34528,7 +34606,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34574,7 +34652,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34626,7 +34704,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34683,7 +34761,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34739,7 +34817,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34786,7 +34864,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34833,7 +34911,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34875,7 +34953,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34918,7 +34996,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -34982,7 +35060,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35041,7 +35119,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35102,7 +35180,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35156,7 +35234,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35208,7 +35286,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35275,7 +35353,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35327,7 +35405,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35382,7 +35460,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35428,7 +35506,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35476,7 +35554,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35536,7 +35614,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35600,7 +35678,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35668,7 +35746,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35727,7 +35805,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35774,7 +35852,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35825,7 +35903,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35874,7 +35952,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -35923,7 +36001,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -36054,7 +36132,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -36207,7 +36285,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -36268,7 +36346,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -36316,7 +36394,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     },
@@ -36403,7 +36481,7 @@
       },
       "verification": {
         "status": "catalog-validated",
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "notes": "Metadata, path, and local Markdown links are checked by scripts/validate_catalog.py; upstream provenance requires source-level review."
       }
     }
