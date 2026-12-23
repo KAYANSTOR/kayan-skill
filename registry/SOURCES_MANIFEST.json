@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -751,6 +751,16 @@
       "license": "MIT (upstream repository); source README disclaims ownership of referenced brands' visual identities",
       "upstream_path": "upstream-addons/awesome-design-md",
       "notes": "Optional, non-active reference snapshot of 134 DESIGN.md analyses. LICENSE and upstream README retained; do not auto-load, treat as a skill, or copy brand identities/assets into projects. No upstream scripts run."
+    },
+    {
+      "repository": "User-authorized private design reference (repository identity withheld)",
+      "categories": [
+        "03-UI-UX-Design"
+      ],
+      "status": "abstracted-original-skill",
+      "commit_or_tag": "c00d140663464e8cbb9dfb9a33f3ba06e255beaf",
+      "license": "User-authorized abstraction; no source code, brand assets, or product-specific names redistributed.",
+      "notes": "Generic Arabic/RTL mobile design-system guidance derived from a private Flutter app; product terminology, assets, business workflows, and identifiers were removed."
     }
   ]
 }
