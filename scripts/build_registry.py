@@ -85,8 +85,14 @@ def main() -> int:
         source_repository = SOURCE_HINTS.get(category)
         if rel.as_posix() in {
             "01-Core-Workflows/salem-eight-step-delivery/SKILL.md",
+            "01-Core-Workflows/product-discovery/SKILL.md",
             "07-SEO-Marketing/brand-reel-pilot/SKILL.md",
+            "07-SEO-Marketing/product-analytics-experimentation/SKILL.md",
             "15-Testing-QA/playwright-testing/SKILL.md",
+            "11-Database-Engineering/data-engineering-analytics/SKILL.md",
+            "12-DevOps-Cloud/terraform-infrastructure-as-code/SKILL.md",
+            "12-DevOps-Cloud/sre-incident-response/SKILL.md",
+            "08-Security-Auditing/privacy-data-governance/SKILL.md",
         }:
             source_repository = "Kayan Soft (original)"
         if rel.as_posix() == "08-Security-Auditing/security-audit-27/SKILL.md":
