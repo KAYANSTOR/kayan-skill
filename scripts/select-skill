@@ -13,6 +13,40 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "registry" / "SKILLS_REGISTRY.json"
+GATE_ID = "01-Core-Workflows/kayan-grillme"
+GATED_STAGES = ("new-project", "new-phase", "new-topic", "material-change")
+STAGES = ("auto", *GATED_STAGES, "approved-continuation", "routine")
+
+# Text matching is deliberately conservative. Agents must classify by meaning
+# using --stage when the wording is ambiguous or a high-impact change is implicit.
+GATE_ALIAS = re.compile(r"(?<![\w-])(?:[/@](?:kayan-)?grill-?me|kayan-grillme)(?![\w-])", re.I)
+GATE_START = re.compile(
+    r"\b(?:start|begin|kick off|initiate|launch|create|build|plan|design)\s+"
+    r"(?:(?:a|the|our|this|new|next|major)\s+){0,4}"
+    r"(?:project|phase|stage|initiative|topic|major feature)\b"
+    r"|\b(?:new|next)\s+(?:project|phase|stage|initiative|topic)\b"
+    r"|(?:ابدا|ابدء|بدا|بدء|نبدا|انشاء|انشي|انشئ|اطلق|الدخول|انتقل|الانتقال)"
+    r"\s+(?:(?:في|ب|بـ|الى|بتنفيذ|تنفيذ|على)\s+){0,3}"
+    r"(?:ال)?(?:مشروع|مرحله|مرحلة|موضوع|مبادره|مبادرة)"
+    r"|(?:مشروع|مرحله|مرحلة|موضوع|مبادره|مبادرة)\s+"
+    r"(?:جديد[هة]?|قادم[هة]?|تالي[هة]?)"
+    r"|(?:قرار|تغيير|تعديل)\s+جوهري|\bmaterial scope change\b",
+    re.I,
+)
+
+
+def gate_reason(task: str, stage: str) -> str | None:
+    normalized = re.sub(r"[\u064b-\u065f\u0670]", "", task)
+    normalized = normalized.translate(str.maketrans("أإآ", "ااا"))
+    if GATE_ALIAS.search(normalized):
+        return "explicit-command"
+    if stage in GATED_STAGES:
+        return stage
+    if stage != "auto":
+        return None
+    if GATE_START.search(normalized):
+        return "detected-start-or-material-change"
+    return None
 
 
 def normalize(text: str) -> set[str]:
@@ -50,6 +84,8 @@ def main() -> int:
     group.add_argument("--task", help="Task description; reads the index only")
     group.add_argument("--id", help="Print the exact indexed skill record")
     parser.add_argument("--limit", type=int, default=5)
+    parser.add_argument("--stage", choices=STAGES, default="auto",
+                        help="Mandatory decision-gate classification; use non-gated stages only for verified approved continuation or routine work")
     parser.add_argument("--include-upstream", action="store_true", help="Include indexed upstream archive entries explicitly")
     parser.add_argument("--json", action="store_true", dest="as_json")
     args = parser.parse_args()
@@ -67,7 +103,21 @@ def main() -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2) if args.as_json else result["path"])
         return 0
 
-    matches = rank(args.task, skills)[: max(args.limit, 1)]
+    reason = gate_reason(args.task, args.stage)
+    if reason:
+        gate = next((skill for skill in skills if skill["id"] == GATE_ID), None)
+        if gate is None:
+            print("Required GrillMe gate missing from index; stop and repair the registry.", file=sys.stderr)
+            return 2
+        if args.as_json:
+            print(json.dumps([{"score": 10000, **gate, "required_gate": True, "gate_reason": reason}], ensure_ascii=False, indent=2))
+        else:
+            print(f"MANDATORY GATE FIRST ({reason}); no SKILL.md content was read")
+            print(f"     {gate['id']}  ::  {gate['summary']}")
+            print(f"     {gate['path']}")
+        return 0
+
+    matches = rank(args.task, [skill for skill in skills if skill["id"] != GATE_ID])[: max(args.limit, 1)]
     if not matches:
         print("No indexed skill matched. Do not scan SKILL.md files; refine the task or update the index.", file=sys.stderr)
         return 2

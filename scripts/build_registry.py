@@ -85,6 +85,7 @@ def main() -> int:
         source_repository = SOURCE_HINTS.get(category)
         if rel.as_posix() in {
             "01-Core-Workflows/salem-eight-step-delivery/SKILL.md",
+            "01-Core-Workflows/kayan-grillme/SKILL.md",
             "01-Core-Workflows/product-discovery/SKILL.md",
             "07-SEO-Marketing/brand-reel-pilot/SKILL.md",
             "07-SEO-Marketing/product-analytics-experimentation/SKILL.md",
@@ -119,8 +120,8 @@ def main() -> int:
                 "repository": source_repository,
                 "upstream_path": None,
                 "commit_or_tag": None,
-                "license": None,
-                "copied_verbatim": True,
+                "license": "LicenseRef-Kayan-Owner-Terms" if rel.as_posix() == "01-Core-Workflows/kayan-grillme/SKILL.md" else None,
+                "copied_verbatim": rel.as_posix() != "01-Core-Workflows/kayan-grillme/SKILL.md",
                 "last_reviewed": None,
             },
             "verification": {

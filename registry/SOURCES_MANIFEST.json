@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-29",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -751,6 +751,17 @@
       "license": "MIT (upstream repository); source README disclaims ownership of referenced brands' visual identities",
       "upstream_path": "upstream-addons/awesome-design-md",
       "notes": "Optional, non-active reference snapshot of 134 DESIGN.md analyses. LICENSE and upstream README retained; do not auto-load, treat as a skill, or copy brand identities/assets into projects. No upstream scripts run."
+    },
+    {
+      "repository": "KAYANSTOR/kayan-skill (Kayan Soft original)",
+      "categories": [
+        "01-Core-Workflows"
+      ],
+      "status": "original-local",
+      "commit_or_tag": "Local original; no upstream commit",
+      "license": "LicenseRef-Kayan-Owner-Terms (root LICENSE)",
+      "upstream_path": null,
+      "notes": "Original kayan-grillme decision gate; independently authored. Existing upstream grill-me is preserved."
     }
   ]
 }
