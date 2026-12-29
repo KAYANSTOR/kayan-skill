@@ -6,6 +6,8 @@
 
 ## الاستخدام الإلزامي للوكيل المصرح له
 
+- [Kayan Full Project Audit](./01-Core-Workflows/kayan-full-project-audit/SKILL.md): تدقيق شامل للمشروع أو المرحلة أو التغييرات، يجمع Alibaba OCR Delegation وGraphify والمهارات المتخصصة مع سجل تغطية قابل للتحقق. الاستدعاء: `/kayan-full-project-audit full` أو `phase` أو `diff`.
+
 - [Kayan GrillMe — بوابة الفهم والاعتماد](./01-Core-Workflows/kayan-grillme/SKILL.md): مرحلة إلزامية قبل بدء مشروع أو مرحلة أو موضوع مهم أو قرار جوهري؛ استدعاء صريح بـ `/grillme`. مثال: `scripts/select-skill --task "ابدأ المرحلة السادسة" --stage new-phase`. لا يبدأ التنفيذ قبل اعتماد النطاق ومعايير القبول.
 
 ```bash

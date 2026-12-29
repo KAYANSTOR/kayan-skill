@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "policy": "Upstream content is not automatically replaced. Review commit/tag and license before updating a copied skill.",
   "sources": [
     {
@@ -762,6 +762,17 @@
       "license": "LicenseRef-Kayan-Owner-Terms (root LICENSE)",
       "upstream_path": null,
       "notes": "Original kayan-grillme decision gate; independently authored. Existing upstream grill-me is preserved."
+    },
+    {
+      "repository": "KAYANSTOR/kayan-skill (Kayan Soft original)",
+      "categories": [
+        "01-Core-Workflows"
+      ],
+      "status": "original-local",
+      "commit_or_tag": "Local original; no upstream commit",
+      "license": "LicenseRef-Kayan-Owner-Terms (root LICENSE)",
+      "local_path": "01-Core-Workflows/kayan-full-project-audit",
+      "notes": "Original orchestration, coverage contract and validator; references indexed skills without modifying or copying upstream Alibaba OCR or Graphify."
     }
   ]
 }

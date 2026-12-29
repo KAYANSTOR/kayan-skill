@@ -14,6 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "registry" / "SKILLS_REGISTRY.json"
 GATE_ID = "01-Core-Workflows/kayan-grillme"
+AUDIT_ID = "01-Core-Workflows/kayan-full-project-audit"
+AUDIT_ALIAS = re.compile(r"(?<![\w-])(?:[/@]kayan-full-project-audit|kayan-full-project-audit)(?![\w-])", re.I)
 GATED_STAGES = ("new-project", "new-phase", "new-topic", "material-change")
 STAGES = ("auto", *GATED_STAGES, "approved-continuation", "routine")
 
@@ -115,6 +117,19 @@ def main() -> int:
             print(f"MANDATORY GATE FIRST ({reason}); no SKILL.md content was read")
             print(f"     {gate['id']}  ::  {gate['summary']}")
             print(f"     {gate['path']}")
+        return 0
+
+    if AUDIT_ALIAS.search(args.task):
+        skill = next((item for item in skills if item["id"] == AUDIT_ID), None)
+        if skill is None:
+            print("Required project audit skill missing from index; repair the registry.", file=sys.stderr)
+            return 2
+        if args.as_json:
+            print(json.dumps([{"score": 10000, **skill}], ensure_ascii=False, indent=2))
+        else:
+            print("INDEX-ONLY SELECTION (no SKILL.md content was read)")
+            print(f"     {skill['id']}  ::  {skill['summary']}")
+            print(f"     {skill['path']}")
         return 0
 
     matches = rank(args.task, [skill for skill in skills if skill["id"] != GATE_ID])[: max(args.limit, 1)]
